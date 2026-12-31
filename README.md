@@ -55,7 +55,7 @@
 
 ### 1. 安装到 Codex
 
-有私有仓库访问权限时，可用 Skills CLI 安装。
+本仓库已公开，可直接使用 Skills CLI 安装。
 
 ```bash
 npx skills add night-silence-z/skill-feishu-requirements-doc --skill feishu-prd-writer
@@ -73,7 +73,7 @@ SKILL.md 位于仓库根目录，安装目录名使用 feishu-prd-writer，保�
 如果已有同名技能，先检查差异，不要直接覆盖本地修改。
 ```
 
-仓库当前为私有，需要安装环境具备相应 GitHub 访问权限；安装不会自动授予飞书权限。Codex 支持通过 Skill Installer 从其他仓库安装技能；安装后未出现时，可重启 Codex。参见 [OpenAI 官方技能文档](https://learn.chatgpt.com/docs/build-skills#install-curated-skills-for-local-use)。
+安装技能不会自动授予飞书权限。读取或写入飞书文档时，仍需相应的飞书授权。安装后若未看到技能，可重启 Codex。参见 [OpenAI 官方技能文档](https://learn.chatgpt.com/docs/build-skills#install-curated-skills-for-local-use)。
 
 ### 2. 带上当前项目材料
 
