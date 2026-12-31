@@ -1,4 +1,4 @@
 interface:
   display_name: "飞书需求文档"
-  short_description: "按你的规范编写简洁需求文档，支持截图、业务流程图与状态图"
-  default_prompt: "使用 $feishu-requirements-doc，基于当前项目最终确认内容编写简洁、分层的需求文档，直接应用修改并去重，按需配截图、业务流程图或状态图。"
+  short_description: "按业务规则和验收结果写需求，支持飞书图文分栏、表格与流程图"
+  default_prompt: "使用 $feishu-requirements-doc，按最终确认的业务规则、交互和结果整理需求，仅保留明确指定的技术约束，按功能分层去重并就近配图。"
