@@ -57,9 +57,9 @@
 
 ```text
 使用 $skill-installer，从以下仓库安装 feishu-requirements-doc：
-https://github.com/night-silence-z/feishu-requirements-doc
+https://github.com/night-silence-z/skill-feishu-requirements-doc
 
-SKILL.md 位于仓库根目录，请保留 agents 和 references 目录。
+SKILL.md 位于仓库根目录，安装目录名使用 feishu-requirements-doc，保留 agents 和 references 目录。
 如果已有同名技能，先检查差异，不要直接覆盖本地修改。
 ```
 
