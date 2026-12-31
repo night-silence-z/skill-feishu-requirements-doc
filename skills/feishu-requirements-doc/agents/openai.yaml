@@ -1,0 +1,6 @@
+interface:
+  display_name: "飞书 PRD 需求文档助手（旧名兼容）"
+  short_description: "兼容旧调用，使用 feishu-prd-writer 的当前规则"
+  default_prompt: "请使用 $feishu-requirements-doc 将本次请求交给 $feishu-prd-writer，沿用已确认的范围。"
+policy:
+  allow_implicit_invocation: false

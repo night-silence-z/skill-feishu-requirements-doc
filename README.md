@@ -1,3 +1,5 @@
+# 飞书 PRD 需求文档助手 · Feishu PRD Writer
+
 ![飞书需求文档：让需求清楚、有层次](docs/assets/readme-cover.png)
 
 <div align="center">
@@ -53,13 +55,21 @@
 
 ### 1. 安装到 Codex
 
+有私有仓库访问权限时，可用 Skills CLI 安装。
+
+```bash
+npx skills add night-silence-z/skill-feishu-requirements-doc --skill feishu-prd-writer
+```
+
+旧调用名为 `$feishu-requirements-doc`。新安装使用 `$feishu-prd-writer`。需要继续使用旧提示词时，请保留新技能，并将仓库中的 [旧名入口](skills/feishu-requirements-doc/) 一并放入同一技能目录，两个文件夹并列。旧名入口只转交请求。
+
 在 Codex 对话中发送：
 
 ```text
-使用 $skill-installer，从以下仓库安装 feishu-requirements-doc：
+使用 $skill-installer，从以下仓库安装 feishu-prd-writer：
 https://github.com/night-silence-z/skill-feishu-requirements-doc
 
-SKILL.md 位于仓库根目录，安装目录名使用 feishu-requirements-doc，保留 agents 和 references 目录。
+SKILL.md 位于仓库根目录，安装目录名使用 feishu-prd-writer，保留 agents 和 references 目录。
 如果已有同名技能，先检查差异，不要直接覆盖本地修改。
 ```
 
@@ -72,7 +82,7 @@ SKILL.md 位于仓库根目录，安装目录名使用 feishu-requirements-doc�
 然后直接调用：
 
 ```text
-使用 $feishu-requirements-doc，基于当前项目已确认内容编写需求文档。
+使用 $feishu-prd-writer，基于当前项目已确认内容编写需求文档。
 写清业务条件、操作和结果，应用最终修改并去重。仅保留明确指定的技术约束。
 需要解释界面时配截图，复杂流转按需配图。
 先在当前对话交付正文，不写入飞书。
@@ -84,7 +94,7 @@ SKILL.md 位于仓库根目录，安装目录名使用 feishu-requirements-doc�
 **精简已有文档**
 
 ```text
-使用 $feishu-requirements-doc 整理这份需求文档。
+使用 $feishu-prd-writer 整理这份需求文档。
 不评审或补全产品逻辑，只优化结构和详略。
 删掉已取消内容，保留实现与验收所需的关键条件。
 ```
@@ -92,7 +102,7 @@ SKILL.md 位于仓库根目录，安装目录名使用 feishu-requirements-doc�
 **补充图示**
 
 ```text
-使用 $feishu-requirements-doc，为这部分复杂状态流转补一张图。
+使用 $feishu-prd-writer，为这部分复杂状态流转补一张图。
 只依据已确认规则，保留超时、回退和重试。
 交付可查看的图，并保存可继续编辑的来源。
 ```
@@ -100,7 +110,7 @@ SKILL.md 位于仓库根目录，安装目录名使用 feishu-requirements-doc�
 **新建飞书文档**
 
 ```text
-使用 $feishu-requirements-doc，基于这份文档新建一份飞书需求文档。
+使用 $feishu-prd-writer，基于这份文档新建一份飞书需求文档。
 原文不动，业务逻辑不变，优化结构、详略和图文表达。
 完成后核对图片、表格和列表层级，并返回新文档链接。
 ```
@@ -218,6 +228,6 @@ SKILL.md 位于仓库根目录，安装目录名使用 feishu-requirements-doc�
 
 **规则写准确，结构分清楚，细节有取舍。**
 
-<sub>feishu-requirements-doc · 个人写作规范 · 非飞书官方插件</sub>
+<sub>feishu-prd-writer · 个人写作规范 · 非飞书官方插件</sub>
 
 </div>

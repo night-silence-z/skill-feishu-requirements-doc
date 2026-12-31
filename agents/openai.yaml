@@ -1,4 +1,4 @@
 interface:
-  display_name: "飞书需求文档"
-  short_description: "按业务规则和验收结果写需求，支持飞书图文分栏、表格与流程图"
-  default_prompt: "使用 $feishu-requirements-doc，按最终确认的业务规则、交互和结果整理需求，仅保留明确指定的技术约束，按功能分层去重并就近配图。"
+  display_name: "飞书 PRD 需求文档助手"
+  short_description: "从讨论和原型提炼业务规则、流程与验收标准，支持飞书图文交付"
+  default_prompt: "使用 $feishu-prd-writer，按最终确认的业务规则、交互和结果整理需求，仅保留明确指定的技术约束，按功能分层去重并就近配图。"

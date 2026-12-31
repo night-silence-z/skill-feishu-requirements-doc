@@ -1,9 +1,11 @@
 ---
-name: feishu-requirements-doc
-description: "在项目中起草、精简或重排产品需求文档（PRD），也适用于从讨论、原型或已开发功能整理需求。以已确认的业务规则、产品行为和验收结果为主，技术实现仅按明确要求写入。按需使用分层列表、图文分栏、表格、截图和业务流程图或状态图，支持飞书交付。学习样例只归纳写法，不主动评审产品逻辑。"
+name: feishu-prd-writer
+description: "从讨论记录、原型或已有功能起草、精简和重排产品需求文档（PRD）。提炼已确认的业务规则、交互流程和验收标准，按需配截图、表格、流程图与状态图，支持飞书文档交付。仅按明确要求写技术约束。学习样例时只归纳写法。 Write and revise product requirements documents (PRDs) for Feishu and Lark, including user flows, business rules and acceptance criteria."
+metadata:
+  tags: "agent-skills, ai-skills, codex, prd, prd-writer, product-management, product-requirements, requirements-analysis, documentation, feishu, lark, flowchart"
 ---
 
-# 飞书需求文档
+# 飞书 PRD 需求文档助手
 
 **先写清产品要达到的结果，再考虑怎样让人快速找到并读懂规则。** 让研发知道什么条件下产品应怎样表现，让测试能判断结果是否符合要求。默认给研发保留实现方式的选择。
 
